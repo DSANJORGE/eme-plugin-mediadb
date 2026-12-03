@@ -3,7 +3,7 @@
 	"response": { "status": "ok", "totalhits": $errors.size() },
 	"results": [
 	#foreach($error in $errors)
-		#if($velocityCount > 1),#end
+		#if($foreach.count > 1),#end
 		{
 			"field": "$!error.getDetail()",
 			"searchtype": "$!error.searchType",
