@@ -1,0 +1,8 @@
+<page>
+	<!-- Messages of a public sales bot channel; ChatModule.loadPublicChannelHistory refuses any other channel type. -->
+	<generator name="velocity"/>
+	<permission name="view">
+		<boolean value="true"/>
+	</permission>
+	<path-action name="ChatModule.loadPublicChannelHistory" />
+</page>

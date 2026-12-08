@@ -1,0 +1,7 @@
+{
+	"response": {
+		"status": "ok",
+		"userid": "anonymous"
+	},
+	"channel": #jesc($currentchannel.id)
+}
